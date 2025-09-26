@@ -1,173 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>My Material 3 Website</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Material Web Components CDN -->
-  <script type="module" src="https://cdn.jsdelivr.net/npm/@material/web@1.0.0/dist/material-web.min.js"></script>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,500,700&display=swap">
-  <style>
-    :root {
-      /* Light theme (Material 3) */
-      --md-sys-color-primary: #6750a4;
-      --md-sys-color-on-primary: #fff;
-      --md-sys-color-secondary: #625b71;
-      --md-sys-color-background: #f5f5f5;
-      --md-sys-color-surface: #fff;
-      --md-sys-color-on-surface: #1c1b1f;
-    }
-
-    body.dark-mode {
-      /* Dark theme (Material 3) */
-      --md-sys-color-primary: #d0bcff;
-      --md-sys-color-on-primary: #381e72;
-      --md-sys-color-secondary: #e8def8;
-      --md-sys-color-background: #181824;
-      --md-sys-color-surface: #1c1b1f;
-      --md-sys-color-on-surface: #e6e1e5;
-    }
-
-    body {
-      margin: 0;
-      font-family: 'Roboto', Arial, sans-serif;
-      background: var(--md-sys-color-background);
-      color: var(--md-sys-color-on-surface);
-      transition: background 0.2s, color 0.2s;
-    }
-
-    header {
-      background: var(--md-sys-color-primary);
-      color: var(--md-sys-color-on-primary);
-      padding: 1rem 2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-    }
-
-    .header-content {
-      display: flex;
-      align-items: center;
-      gap: 2rem;
-    }
-
-    nav a {
-      color: var(--md-sys-color-on-primary);
-      text-decoration: none;
-      margin: 0 1rem;
-      font-weight: 500;
-      transition: opacity 0.2s;
-    }
-    nav a:hover {
-      opacity: 0.7;
-    }
-
-    main {
-      max-width: 800px;
-      margin: 2rem auto;
-      padding: 1rem;
-    }
-
-    .card {
-      background: var(--md-sys-color-surface);
-      border-radius: 12px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-      padding: 2rem;
-      margin-bottom: 2rem;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      color: var(--md-sys-color-on-surface);
-      transition: background 0.2s, color 0.2s;
-    }
-
-    h1, h2 {
-      font-weight: 500;
-      margin-top: 0;
-    }
-
-    .dark-toggle-btn {
-      background: var(--md-sys-color-secondary);
-      color: var(--md-sys-color-on-primary);
-      border: none;
-      border-radius: 20px;
-      padding: 0.5rem 1rem;
-      font-size: 1rem;
-      cursor: pointer;
-      margin-left: 1rem;
-      transition: background 0.2s, color 0.2s;
-    }
-
-    @media (max-width: 600px) {
-      header, main {
-        padding: 1rem;
-      }
-      .card {
-        padding: 1rem;
-      }
-      .header-content {
-        flex-direction: column;
-        gap: 1rem;
-      }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <title>Discover Saudi Arabia</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div class="header-content">
-      <div style="font-size: 1.5rem; font-weight: 700;">My Material 3 Website</div>
-      <nav>
-        <a href="#">Home</a>
-        <a href="#">About</a>
-        <a href="#">Contact</a>
-      </nav>
-    </div>
-    <button class="dark-toggle-btn" id="themeToggle">🌙 Dark Mode</button>
-  </header>
-  <main>
-    <div class="card">
-      <h1>Welcome to Material 3!</h1>
-      <p>This site is now styled with Material Design 3. Enjoy modern colors, components, and responsive layouts.</p>
-      <!-- Material Button -->
-      <md-filled-button label="Get Started" @click="${() => alert('Welcome!')}"></md-filled-button>
-    </div>
-
-    <div class="card">
-      <h2>Features</h2>
-      <ul>
-        <li>Material 3 color scheme</li>
-        <li>Responsive layout</li>
-        <li>Material Web Components</li>
-        <li>Accessible design</li>
-        <li>Dark mode support</li>
-      </ul>
-    </div>
-  </main>
-  <script>
-    // Dark mode toggle logic
-    const toggleBtn = document.getElementById('themeToggle');
-    const body = document.body;
-
-    function updateThemeBtn() {
-      if (body.classList.contains('dark-mode')) {
-        toggleBtn.textContent = '☀️ Light Mode';
-      } else {
-        toggleBtn.textContent = '🌙 Dark Mode';
-      }
-    }
-
-    toggleBtn.addEventListener('click', () => {
-      body.classList.toggle('dark-mode');
-      updateThemeBtn();
-      localStorage.setItem('theme', body.classList.contains('dark-mode') ? 'dark' : 'light');
-    });
-
-    // Optional: persist theme preference
-    if (localStorage.getItem('theme') === 'dark') {
-      body.classList.add('dark-mode');
-    }
-    updateThemeBtn();
-  </script>
+    <header>
+        <h1>Discover Saudi Arabia</h1>
+        <nav>
+            <a href="#history">History</a>
+            <a href="#culture">Culture</a>
+            <a href="#tourism">Tourism</a>
+            <a href="#economy">Economy</a>
+            <a href="#gallery">Gallery</a>
+        </nav>
+    </header>
+    <main>
+        <section id="history">
+            <h2>History</h2>
+            <p>Saudi Arabia, founded in 1932 by King Abdulaziz, is known for its rich and ancient history, from early civilizations to the birth of Islam in Mecca and Medina.</p>
+        </section>
+        <section id="culture">
+            <h2>Culture</h2>
+            <p>Saudi culture is deeply rooted in Islamic traditions. It features traditional dress, music, dance (such as the Ardah), and world-renowned hospitality.</p>
+        </section>
+        <section id="tourism">
+            <h2>Tourism</h2>
+            <p>Key sites include Mecca, Medina, Riyadh, Jeddah, Al-Ula, and the Red Sea coast. Saudi Arabia is opening up to tourists with the Vision 2030 initiative.</p>
+        </section>
+        <section id="economy">
+            <h2>Economy</h2>
+            <p>The Saudi economy is one of the largest in the Middle East, driven by oil exports and diversification efforts towards tourism, entertainment, and technology.</p>
+        </section>
+        <section id="gallery">
+            <h2>Gallery</h2>
+            <div class="gallery">
+                <img src="images/mecca.jpg" alt="Mecca">
+                <img src="images/alula.jpg" alt="Al-Ula">
+                <img src="images/jeddah.jpg" alt="Jeddah">
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2025 Discover Saudi Arabia</p>
+    </footer>
 </body>
 </html>
